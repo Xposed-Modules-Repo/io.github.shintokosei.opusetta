@@ -39,10 +39,10 @@ A modern Android device-environment spoofing and guard module built on `libxpose
 
 ## Open-Core Architecture
 
-To preserve long-term effectiveness against rapid client-side detection changes, this project separates the open-source shell from the private adversarial core:
+To balance community transparency in the UI/data layers with sustainable maintenance of low-level runtime compatibility, Opusetta adopts a layered **Open-Source Manager Shell + Proprietary Runtime Core** architecture:
 
-- **Public Repository (GNU GPL-3.0 + Section 7 Exception)**: Full open-source manager UI (dual Miuix / Material 3 Expressive engines), config schema & codec, local IP/anti-ban audit, 4-source map picker, LSPosed service & scope monitor, and a compilable `XposedModule` stub (`app/src/publicHook`).
-- **Private Core (`core-private`)**: Runtime adversarial hooks, network gating, and fail-closed launch guard are maintained privately by ShintoKosei; official releases are compiled, obfuscated/hardened, and signed in a private pipeline, distributing **signed Release APKs only**.
+- **Public Repository (GNU GPL-3.0 + Section 7 Exception)**: Full open-source manager UI (dual Miuix / Material 3 Expressive engines), configuration schema & codec, local network & exit-IP audit, 4-source map picker, LSPosed service & scope management, and a standalone compilable `XposedModule` stub (`app/src/publicHook`).
+- **Proprietary Runtime Core (`core-private`)**: In-process environment consistency hooks, signal isolation, and pre-launch network guard are maintained privately by ShintoKosei; official releases are built, hardened, and signed in a private pipeline, distributing **signed Release APKs only**.
 
 ---
 
