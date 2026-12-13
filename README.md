@@ -12,6 +12,7 @@
 
 ![Android](https://img.shields.io/badge/Android-io.github.shintokosei.opusetta-DB7656?logo=android&logoColor=white)
 ![LSPosed](https://img.shields.io/badge/libxposed-API%20102-3482FF)
+[![翻译状态](https://l10n.8526.nl/widget/opusetta/svg-badge.svg)](https://l10n.8526.nl/engage/opusetta/)
 ![License](https://img.shields.io/badge/License-GPL--3.0-blue)
 
 <br clear="right" />
@@ -48,7 +49,7 @@
 
 ## 快速使用
 
-1. **下载安装包**：前往 [Releases](https://github.com/Xposed-Modules-Repo/io.github.shintokosei.opusetta/releases) 页面或官方发布频道，下载正式签名混淆版 `Opusetta-v*-release.apk`。
+1. **下载安装包**：前往 [Releases](../../releases) 页面或官方发布频道，下载正式签名混淆版 `Opusetta-v*-release.apk`。
 2. **在 LSPosed 中激活**：安装 APK 后打开支持 `libxposed` API 102 的 LSPosed 管理器，启用 **Opusetta** 并勾选目标应用（如 `com.anthropic.claude`）。
 3. **选择地区并体检**：打开 Opusetta，在「主页」执行 **本机 IP 体检** 并选择与出口 IP 一致的伪装地区，按需在「设置」中配置启动前熔断守卫与按应用覆写后，重启目标应用即可生效。
 
@@ -76,9 +77,19 @@ git clone https://github.com/ShintoKosei/Opusetta.git
 ## 隐私、安全与免责声明
 
 - **纯本地运行与设备侧隔离**：Opusetta 仅在您勾选的目标应用进程内改写设备侧系统信号，不设自有后端服务器，也不收集或上传任何遥测数据。
-- **有限的网络访问用途**：模块管理界面仅在您主动触发「出口 IP 检测 / 本机 IP 体检」或浏览「定位」地图瓦片时发起只读网络请求；目标应用是否可用仍取决于您自身的出口 IP 信誉。
+- **有限的网络访问用途**：模块管理界面仅在您主动触发「出口 IP 检测 / 本机 IP 体检」、检查更新或浏览「定位」地图瓦片时发起只读网络请求；所有多语言界面文案均在编译期静态打包至 APK，切换语言完全离线，不会在运行期联网拉取翻译文本（仅在您手动点击「参与翻译」时跳转外部浏览器打开 Weblate）。目标应用是否可用仍取决于您自身的出口 IP 信誉。
 - **配置与发布安全**：配置导入/导出完全由系统文件选择器（SAF）在本地完成；正式版由私有构建流水线通过加密 Secrets 完成签名并附带 `SHA256SUMS.txt` 校验文件。
 - **免责声明**：本项目仅供 Android 系统机制研究、隐私保护测试与个人学习交流使用，严禁用于任何违反当地法律法规或侵害第三方权益的用途。使用本模块修改设备环境信息可能违反目标服务的使用条款，因使用本项目引发的任何账号风控、功能受限、封禁或其他直接或间接后果，均由使用者自行承担，开发者与贡献者不承担任何责任。
+
+---
+
+## 贡献翻译
+
+Opusetta 界面文案基于标准 Android XML 资源托管于自建 Weblate 平台，欢迎协助将本模块翻译为更多语言：
+
+[![翻译进度](https://l10n.8526.nl/widget/opusetta/multi-auto.svg)](https://l10n.8526.nl/engage/opusetta/)
+
+- 前往 [Weblate（l10n.8526.nl）](https://l10n.8526.nl/engage/opusetta/) 参与协作翻译。
 
 ---
 
